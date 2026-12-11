@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digitalo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Écran de connexion -->
+  <section id="ecran-connexion" class="ecran">
+    <div class="boite">
+      <h1>Digitalo</h1>
+      <p>Créez votre produit digital étape par étape.</p>
+      <input type="email" id="email" placeholder="Email">
+      <input type="password" id="mdp" placeholder="Mot de passe">
+      <p id="erreur" class="erreur"></p>
+      <button id="btn-connexion">Se connecter</button>
+      <button id="btn-inscription" class="secondaire">Créer un compte</button>
+      <button id="btn-google" class="secondaire">Continuer avec Google</button>
+    </div>
+  </section>
+
+  <!-- Application -->
+  <section id="ecran-app" class="ecran cache">
+    <header>
+      <h2>Digitalo</h2>
+      <nav>
+        <button data-page="niches">Niches</button>
+        <button data-page="produit">Produit</button>
+        <button data-page="creations">Mes créations</button>
+        <button id="btn-deconnexion" class="secondaire">Déconnexion</button>
+      </nav>
+    </header>
+
+    <main>
+      <div id="page-niches" class="page"></div>
+      <div id="page-produit" class="page cache"></div>
+      <div id="page-guide" class="page cache"></div>
+      <div id="page-creations" class="page cache"></div>
+    </main>
+  </section>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
